@@ -1,0 +1,253 @@
+{
+  "movies": [
+    {
+      "title": "Baahubali: The Beginning",
+      "image": "https://images.justwatch.com/poster/337830029/s166/baahubali-the-epic.avif",
+      "link": "#"
+    },
+    {
+      "title": "Hi Nanna",
+      "image": "https://images.justwatch.com/poster/311292828/s166/nani30.avif",
+      "link": "#"
+    },
+    {
+      "title": "Dhurandhar",
+      "image": "https://images.justwatch.com/poster/340126450/s166/dhurandhar-2025.avif",
+      "link": "#"
+    },
+    {
+      "title": "Oppenheimer",
+      "image": "https://images.justwatch.com/poster/305252655/s166/oppenheimer.avif",
+      "link": "#"
+    },
+    {
+      "title": "Jersey",
+      "image": "https://images.justwatch.com/poster/125540483/s166/jersey.avif",
+      "link": "#"
+    },
+    {
+      "title": "Avengers: Endgame",
+      "image": "https://images.justwatch.com/poster/118339636/s166/avengers-endgame.avif",
+      "link": "#"
+    },
+    {
+      "title": "Avatar",
+      "image": "https://images.justwatch.com/poster/8730058/s166/avatar.avif",
+      "link": "#"
+    },
+    {
+      "title": "Deadpool 3",
+      "image": "https://images.justwatch.com/poster/318387357/s166/deadpool-3.avif",
+      "link": "#"
+    },
+    {
+      "title": "Lokah Chapter One: Chandra",
+      "image": "https://images.justwatch.com/poster/336514232/s166/lokah-chapter-one-chandra.avif",
+      "link": "#"
+    },
+    {
+      "title": "Mayabazar",
+      "image": "https://images.justwatch.com/poster/338035234/s166/mayabazar.avif",
+      "link": "#"
+    },
+    {
+      "title": "K.G.F: Chapter 2",
+      "image": "https://images.justwatch.com/poster/249962156/s166/k-g-f-chapter-2.avif",
+      "link": "#"
+    },
+    {
+      "title": "Little Hearts",
+      "image": "https://images.justwatch.com/poster/336471637/s166/little-hearts-2025.avif",
+      "link": "#"
+    }
+  ],
+
+  "webSeries": [
+    {
+      "title": "Stranger Things",
+      "image": "https://images.justwatch.com/poster/301444843/s166/stranger-things.avif",
+      "link": "https://www.justwatch.com/in/tv-show/stranger-things"
+    },
+    {
+      "title": "The Family Man",
+      "image": "https://images.justwatch.com/poster/146823074/s166/the-family-man.avif",
+      "link": "https://www.justwatch.com/in/tv-show/the-family-man"
+    },
+    {
+      "title": "Game of Thrones",
+      "image": "https://images.justwatch.com/poster/297859466/s166/game-of-thrones.avif",
+      "link": "https://www.justwatch.com/in/tv-show/game-of-thrones"
+    }, 
+    {
+      "title": "Money Heist",
+      "image": "https://images.justwatch.com/poster/249335581/s166/paperhouse.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Farzi",
+      "image": "https://images.justwatch.com/poster/303328524/s166/farzi.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Breaking Bad",
+      "image": "https://images.justwatch.com/poster/110511366/s166/breaking-bad.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Captain Miller",
+      "image": "https://images.justwatch.com/poster/309492176/s166/captain-miller.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Mirzapur",
+      "image": "https://images.justwatch.com/poster/340839284/s166/mirzapur.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Captain Miller",
+      "image": "https://images.justwatch.com/poster/309492176/s166/captain-miller.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Daredevil",
+      "image": "https://images.justwatch.com/poster/326901759/s166/daredevil-born-again.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "The Walking Dead",
+      "image": "https://images.justwatch.com/poster/301587072/s166/the-walking-dead.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Sacred Games",
+      "image": "https://images.justwatch.com/poster/71314737/s166/sacred-games.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    }
+  ],
+
+  "tvShows": [
+    {
+      "title": "Band of Brothers",
+      "image": "https://images.justwatch.com/poster/307709934/s166/band-of-brothers.avif",
+      "link": "https://www.justwatch.com/in/tv-show/house-of-the-dragon"
+    },
+    {
+      "title": "True Detective",
+      "image": "https://images.justwatch.com/poster/243933917/s166/true-detective.avif",
+      "link": "https://www.justwatch.com/in/tv-show/true-detective"
+    },
+    {
+      "title": "The Wire ",
+      "image": "https://images.justwatch.com/poster/176159366/s166/the-wire.avif",
+      "link": "https://www.justwatch.com/in/tv-show/the-boys"
+    },
+     {
+      "title": "The Kapil Sharma Show ",
+      "image": "https://images.justwatch.com/poster/300673007/s166/the-kapil-sharma-show.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Bigg Boss ",
+      "image": "https://images.justwatch.com/poster/335665149/s166/bigg-boss.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Doraemon ",
+      "image": "https://images.justwatch.com/poster/266921488/s166/doraemon.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Man vs. Wild ",
+      "image": "https://images.justwatch.com/poster/176954155/s166/man-vs-wild.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Food Factory",
+      "image": "https://images.justwatch.com/poster/340041935/s166/food-factory-ca.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Forged in Fire",
+      "image": "https://images.justwatch.com/poster/302429579/s166/forged-in-fire.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    }, 
+    {
+      "title": "Avatar: The Last Airbender",
+      "image": "https://images.justwatch.com/poster/317089738/s166/avatar-the-last-airbender-2005.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Our Planet",
+      "image": "https://images.justwatch.com/poster/121570473/s166/our-planet.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "The Last Dance",
+      "image": "Sherlock",
+      "link": "https://images.justwatch.com/poster/177867069/s166/sherlock.avif"
+    }
+  ],
+
+  "upcoming": [
+    {
+      "title": "Varanasi",
+      "image": "https://images.justwatch.com/poster/338957081/s166/varanasi.avif",
+      "link": "https://www.justwatch.com/in/movie/kalki-2898-ad"
+    },
+    {
+      "title": "Toxic",
+      "image": "https://images.justwatch.com/poster/340717479/s166/toxic-2025-2.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Peddi",
+      "image": "https://images.justwatch.com/poster/328922401/s166/peddi.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Avengers: Doomsday",
+      "image": "https://images.justwatch.com/poster/319495274/s166/avengers-the-kang-dynasty.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Michael",
+      "image": "https://images.justwatch.com/poster/341416205/s166/michael-2025-0.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "The Bride!",
+      "image": "https://images.justwatch.com/poster/336144097/s166/the-bride-2025.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Supergirl",
+      "image": "https://images.justwatch.com/poster/339996464/s166/supergirl-woman-of-tomorrow.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Hamnet",
+      "image": "https://images.justwatch.com/poster/336608673/s166/hamnet.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Hoppers",
+      "image": "https://images.justwatch.com/poster/341533810/s166/hoppers.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Moana",
+      "image": "https://images.justwatch.com/poster/252769591/s166/moana.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Digger",
+      "image": "https://images.justwatch.com/poster/340314707/s166/.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    },
+     {
+      "title": "Solo Mio",
+      "image": "https://images.justwatch.com/poster/341769612/s166/solo-mio.avif",
+      "link": "https://www.justwatch.com/in/movie/captain-miller"
+    }
+  ]
+}
